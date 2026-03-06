@@ -1,0 +1,42 @@
+.note-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.note-card:hover {
+  border-color: var(--accent);
+  box-shadow: 0 2px 12px var(--accent-alpha);
+}
+
+.note-card__text {
+  margin: 0 0 var(--space-3);
+  color: var(--text-primary);
+  font-size: var(--text-base);
+  line-height: 1.6;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.note-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.note-card__date {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+}
+
+.note-card__delete {
+  color: var(--text-muted);
+  transition: color 0.15s ease;
+  line-height: 1;
+}
+
+.note-card__delete:hover {
+  color: var(--danger);
+}
